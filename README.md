@@ -85,7 +85,7 @@ docker-compose run --rm analyzer --log /data/example.log --top 20
 127.0.0.1 - - [22/Jan/2024:12:34:56 +0000] "GET /index.html HTTP/1.1" 200 1024 "-" "Mozilla/5.0"
 
 ## Пример вывода
-
+```
 Log analysis:
 
  Basic Statistics:
@@ -130,3 +130,4 @@ Log analysis:
  Top error URLs:
     1. /downloads/product_1                                   20,797 errors
     2. /downloads/product_2                                   13,121 errors
+    ```
