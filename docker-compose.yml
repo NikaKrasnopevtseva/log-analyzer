@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  log-analyzer:
+    build: .
+    container_name: log-analyzer
+    volumes:
+      - ./logs:/data
+    command: --log /data/access.log --top 10
